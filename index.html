@@ -731,6 +731,54 @@
 .events h3{font:normal 22px/1.22 Georgia,serif;margin:5px 0}
 #presentations summary{cursor:pointer;color:#006b68;font-weight:bold;padding:12px 0}
 #news{scroll-margin-top:96px}
+[hidden]{display:none!important}
+html{scroll-behavior:auto}
+main>section,footer{min-height:calc(100svh - 79px);outline:0!important}
+.hero{padding-block:36px}
+#current-interests{margin-top:17px;background:#eff7f5;padding:17px 20px;border-radius:6px;color:#203f4b;font-size:15px;line-height:1.5}
+#current-interests .tag{font-size:11px;margin:0;letter-spacing:1.65px}
+#current-interests p{margin:7px 0;font-size:inherit;line-height:inherit}
+#current-interests a{font-weight:bold;color:var(--t)}
+#current-interests a:hover,.events a:hover{text-decoration:underline}
+.archive{max-width:860px}
+.archive h2{margin:12px 0 28px}
+.events a{color:var(--t)}
+#news .events li{display:grid;grid-template-columns:168px auto;align-items:baseline}
+#news .events p{margin:0}
+#news .events time{font-size:15px}
+#contact .row:first-child{gap:44px}
+#contact h2{margin-top:0}
+@media(min-width:941px){
+ .photos{max-width:450px;justify-self:center;width:100%}
+ .photos .portrait{aspect-ratio:1.35;object-position:59% 56%}
+ .hero .lead{font-size:16.5px}
+}
+@media(max-width:1050px){
+ nav.open{grid-template-columns:1fr 1fr;column-gap:22px;box-shadow:0 12px 18px #122e4010}
+ nav a{padding:11px 2px;font-size:16px}
+ header button{font-size:16px}
+}
+@media(max-width:940px){
+ .hero{max-width:620px;padding-block:24px}
+ .photos{display:contents}
+ .photos .portrait{order:-1;aspect-ratio:2.05;object-position:58% 55%;margin:6px 0 10px}
+ .hero .lead:nth-of-type(1){order:0}
+ .hero .lead:nth-of-type(2){order:1}
+ #current-interests{order:2;margin:12px 0;padding:15px 16px}
+ .hero .lead:nth-of-type(3){order:3}
+ .moments{order:4;margin:8px 0}
+ .hero blockquote{order:5;margin:15px 0 20px}
+ .hero .links{order:6;gap:16px;flex-wrap:wrap;font-size:15px}
+ .hero .primary{padding:10px 12px}
+}
+@media(max-width:740px){
+ #news .events li{display:block}
+ main>section,footer{min-height:calc(100svh - 65px)}
+ #contact .row:first-child{gap:16px}
+ #cv .links{gap:12px;flex-wrap:wrap}
+ #cv .row{flex-direction:column;align-items:flex-start}
+ #cv iframe{height:65svh!important}
+}
 </style>
   </head>
   <body>
@@ -752,7 +800,7 @@
           <a href="#about" class="active">Home</a
           ><a href="#research">Research</a
           ><a href="#publications">Publications</a
-          ><a href="#resources">Resources</a><a href="Xinglin-Zeng-CV.pdf" target="_blank" rel="noopener">CV</a
+          ><a href="#resources">Resources</a><a href="#cv">CV</a
           ><a href="#presentations">Presentations</a><a href="#news">News</a
           ><a href="#contact">Contact</a>
         </nav>
@@ -788,7 +836,7 @@
           </blockquote>
           <div class="links">
             <a class="primary" href="#research"
-              >Explore research <span>↓</span></a
+              >Explore research <span>→</span></a
             ><a href="mailto:xzeng@som.umaryland.edu"
               >Email
               <svg
@@ -847,9 +895,7 @@
               alt="Looking across a mountain lake in autumn"
             />
           </div>
-        </div>
-      </section>
-      <section class="tint" id="research">
+<aside id="current-interests"><div class="tag">Academic opportunities</div><p>Dr. Zeng is currently interested in joint grant applications, career development programs, and editorial roles in neuroimaging, brain aging, and cognitive neuroscience.</p><a href="#contact">Get in touch →</a></aside></div></section><section class="tint" id="research">
         <div class="wrap">
           <h2>Research</h2>
           <div class="topics">
@@ -1180,10 +1226,10 @@
         <iframe title="Xinglin Zeng, PhD — full curriculum vitae" loading="lazy"
           src="Xinglin-Zeng-CV.pdf#view=FitH" style="display:block;width:100%;height:72vh;border:1px solid #d6e4e4;margin-top:24px"></iframe>
       </section>
-      <section class="tint" id="presentations"><div class="wrap resource">
+      <section class="tint" id="presentations"><div class="wrap archive">
 <article><div class="tag">Presentations</div><h2>Talks and posters</h2><ul class="events"><li><time>January 13, 2027 · Upcoming</time><h3>Human Amyloid Imaging · Poster A38</h3><p>Beyond amyloid burden: White-matter microstructural subtypes reveal heterogeneity in cognitive decline.<br>San Juan, Puerto Rico · Board 17<br><a href="https://hai.worldeventsforum.com/posters/#a38">View poster listing ↗</a></p></li></ul><h3 style="font:26px/1.2 Georgia,serif;margin:16px 0">Normative Cerebral Perfusion Across the Lifespan</h3><ul class="events"><li><time>August 2026 · Invited talk</time><h3>NIH · NIDA Journal Club</h3><p>Neuroimaging Research Branch, National Institute on Drug Abuse</p></li><li><time>January 23, 2026 · Award lecture</time><h3>Baltimore Brain Series</h3><p>National Institute on Drug Abuse, NIH · Baltimore, MD</p></li><li><time>May 2025 · Poster</time><h3>ISMRM Annual Meeting</h3><p>Honolulu, HI</p></li><li><time>March 2025 · Oral presentation</time><h3>ISMRM Perfusion Workshop</h3><p>Pamplona, Spain</p></li></ul>
 <details><summary>Earlier presentations (2022–2024)</summary><ul class="events"><li><time>2024 · Poster</time><h3>Connectome-based markers of frontotemporal dementia subtypes</h3><p>OHBM Annual Meeting · Seoul, South Korea</p></li><li><time>September 2023 · Poster</time><h3>Brain network dysfunction across frontotemporal dementia subtypes</h3><p>Biennial Conference on Resting State Brain Connectivity · Dallas, TX · Travel Award</p></li><li><time>September 2023 · Oral presentation</time><h3>Brain network dysfunction across frontotemporal dementia subtypes</h3><p>4th Macau Symposium on Cognitive and Brain Sciences · Macao</p></li><li><time>July 2023 · Virtual poster</time><h3>Risky decision-making in internet gaming disorder using EEG and fNIRS</h3><p>16th Annual Meeting of the Chinese Neuroscience Society · Zhuhai, China</p></li><li><time>November 2022 · Virtual poster</time><h3>Alpha-band functional connectivity in the oldest old</h3><p>3rd Macau Symposium on Cognitive and Brain Sciences · Macao · Excellent Presentation Award</p></li></ul></details></article>
-<article id="news"><div class="tag">News</div><h2>Recent updates</h2><ul class="events"><li><time>December 2026</time><p>Dr. Zeng joined the editorial board of <i>BMC Neurology</i>.</p></li><li><time>November 2026</time><p>Human Amyloid Imaging accepted Dr. Zeng’s poster on white matter subtypes and cognitive decline for its 2027 meeting.</p></li><li><time>November 2026</time><p>Dr. Zeng was promoted to Research Associate in the Department of Diagnostic Radiology and Nuclear Medicine at the University of Maryland School of Medicine.</p></li><li><time>September 2026</time><p>The Alzheimer’s Disease Neuroimaging Initiative selected Dr. Zeng as an <b>ADNI HESP Scholar</b> for 2026–2027.</p></li><li><time>August 2026</time><p>Dr. Zeng gave an invited talk on cerebral perfusion across the lifespan at the NIH Neuroimaging Research Branch Journal Club.</p></li><li><time>March 2026</time><p><i>Alzheimer’s &amp; Dementia</i> published Dr. Zeng’s <a href="https://doi.org/10.1002/alz.71203">study of progressive hypoperfusion in Alzheimer’s disease ↗</a>.</p></li><li><time>February 2026</time><p>The University of Maryland, Baltimore selected Dr. Zeng as one of two postdoctoral nominees for the <b>Regeneron Prize for Creative Innovation</b>.</p></li><li><time>January 2026</time><p>As a 2025 <b>Baltimore Brain Series Award</b> recipient, Dr. Zeng presented his research at the National Institute on Drug Abuse, NIH, in Baltimore.</p></li></ul></article>
+</div></section><section id="news"><div class="wrap archive"><article><div class="tag">News</div><h2>Recent updates</h2><ul class="events"><li><time>December 2026</time><p>Dr. Zeng joined the editorial board of <i>BMC Neurology</i>.</p></li><li><time>November 2026</time><p>Human Amyloid Imaging accepted Dr. Zeng’s poster on white matter subtypes and cognitive decline for its 2027 meeting.</p></li><li><time>November 2026</time><p>Dr. Zeng was promoted to Research Associate in the Department of Diagnostic Radiology and Nuclear Medicine at the University of Maryland School of Medicine.</p></li><li><time>September 2026</time><p>The Alzheimer’s Disease Neuroimaging Initiative selected Dr. Zeng as an <b>ADNI HESP Scholar</b> for 2026–2027.</p></li><li><time>August 2026</time><p>Dr. Zeng gave an invited talk on cerebral perfusion across the lifespan at the NIH Neuroimaging Research Branch Journal Club.</p></li><li><time>March 2026</time><p><i>Alzheimer’s &amp; Dementia</i> published Dr. Zeng’s <a href="https://doi.org/10.1002/alz.71203">study of progressive hypoperfusion in Alzheimer’s disease ↗</a>.</p></li><li><time>February 2026</time><p>The University of Maryland, Baltimore selected Dr. Zeng as one of two postdoctoral nominees for the <b>Regeneron Prize for Creative Innovation</b>.</p></li><li><time>January 2026</time><p>As a 2025 <b>Baltimore Brain Series Award</b> recipient, Dr. Zeng presented his research at the National Institute on Drug Abuse, NIH, in Baltimore.</p></li></ul></article>
 </div></section>
     </main>
     <footer id="contact">
@@ -1276,10 +1322,9 @@
             ></a>
           </div>
         </div>
-        <!-- Temporary professional interests -->
-        <p id="current-interests" style="margin:28px 0 0;max-width:90ch;font-size:16px;line-height:1.6">Dr. Zeng is currently interested in joint grant applications, career development programs, and editorial roles in neuroimaging, brain aging, and cognitive neuroscience.</p>
+        
         <div class="row foot">
-          <span>© Xinglin Zeng</span><a href="#about">Back to top ↑</a>
+          <span>© Xinglin Zeng</span><a href="#about">Home →</a>
         </div>
       </div>
     </footer>
@@ -1287,7 +1332,7 @@
       const menu = document.querySelector("header button"),
         nav = document.querySelector("nav");
       function toggleMenu(open) {
-        nav.classList.toggle("open", open);
+        nav.classList.toggle("open", open);menu.textContent=open?"Close":"Menu";
         menu.setAttribute("aria-expanded", open);
       }
       menu.onclick = () => toggleMenu(!nav.classList.contains("open"));
@@ -1296,27 +1341,34 @@
         if (e.key === "Escape") toggleMenu(false);
       };
       const items = [...nav.querySelectorAll('a[href^="#"]')];
-      function highlight() {
-        let current =
-          items
-            .filter(
-              (a) =>
-                document.querySelector(a.hash).getBoundingClientRect().top <=
-                105,
-            )
-            .pop() || items[0];
-        if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2)
-          current =
-            items.find(
-              (a) =>
-                a.hash === location.hash &&
-                document.querySelector(a.hash).getBoundingClientRect().top >=
-                  -1,
-            ) || items.at(-1);
-        items.forEach((a) => a.classList.toggle("active", a === current));
+      const views=[...document.querySelectorAll('main > section, footer')];
+      const homeTitle=document.title;
+      function showView(){
+        const id=location.hash.slice(1);
+        const page=views.find(v=>v.id===id)||views[0];
+        toggleMenu(false);
+        views.forEach(v=>v.hidden=v!==page);
+        items.forEach(a=>{
+          const active=a.hash==='#'+page.id;
+          a.classList.toggle('active',active);
+          if(active){
+            a.setAttribute('aria-current','page');
+            document.title=page===views[0]?homeTitle:a.textContent+' | Xinglin Zeng, PhD';
+          }else a.removeAttribute('aria-current');
+        });
+        page.tabIndex=-1;
+        page.focus({preventScroll:true});
+        window.scrollTo(0,0);
+        if(id==='current-interests')document.getElementById(id).scrollIntoView({block:'center'});
       }
-      addEventListener("scroll", highlight);
-      addEventListener("hashchange", highlight);
+      addEventListener('hashchange',showView);
+      document.addEventListener('click',e=>{
+        if(!e.target.closest('header')) toggleMenu(false);
+        const link=e.target.closest('a[href^="#"]');
+        if(link && link.hash===location.hash){e.preventDefault();showView()}
+      });
+      menu.addEventListener('click',()=>menu.textContent=nav.classList.contains('open')?'Close':'Menu');
+      showView();
       document.querySelector("select").onchange = (e) =>
         document
           .querySelectorAll(".paper")
